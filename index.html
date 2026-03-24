@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K44N Software - Premium Access</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="stars"></div>
+
+    <div class="container">
+        <div id="register-section" class="card">
+            <h2>Kayıt Ol</h2>
+            <p>Erişim için geçerli bir lisans anahtarı girin.</p>
+            <input type="text" id="reg-user" placeholder="Kullanıcı Adı">
+            <input type="password" id="reg-pass" placeholder="Şifre">
+            <input type="text" id="reg-license" placeholder="Lisans Anahtarı (Örn: KAAN-2026)">
+            <button onclick="handleRegister()">Kayıt Ol</button>
+            <p class="switch">Zaten hesabın var mı? <a href="#" onclick="showLogin()">Giriş Yap</a></p>
+        </div>
+
+        <div id="login-section" class="card hidden">
+            <h2>Giriş Yap</h2>
+            <input type="text" id="login-user" placeholder="Kullanıcı Adı">
+            <input type="password" id="login-pass" placeholder="Şifre">
+            <button onclick="handleLogin()">Giriş Yap</button>
+        </div>
+
+        <div id="dashboard" class="card hidden wide">
+            <h2>Hoş Geldin, <span id="user-display"></span></h2>
+            <div class="category-box">
+                <h3>Roblox Kategorisi</h3>
+                <div class="product-card">
+                    <span>Roblox Multi-Tool v1.0</span>
+                    <button class="start-btn" onclick="startProgram()">START</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

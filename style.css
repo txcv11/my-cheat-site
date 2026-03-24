@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #0a0a0a;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Yýldýz Animasyonu */
+#stars {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: radial-gradient(ellipse at bottom, #1B2735 0%, #090A0F 100%);
+}
+
+.star {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    opacity: 0.5;
+    animation: moveStars linear infinite;
+}
+
+@keyframes moveStars {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-100vh);
+    }
+}
+
+/* Kart Tasarýmý */
+.container {
+    z-index: 1;
+}
+
+.card {
+    background: rgba(20, 20, 20, 0.8);
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #7d2ae8; /* Neon Mor */
+    box-shadow: 0 0 20px rgba(125, 42, 232, 0.2);
+    text-align: center;
+    width: 350px;
+    backdrop-filter: blur(10px);
+}
+
+.wide {
+    width: 500px;
+}
+
+.hidden {
+    display: none;
+}
+
+h2 {
+    color: #a366ff;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: #151515;
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: white;
+    box-sizing: border-box;
+}
+
+    input:focus {
+        border-color: #7d2ae8;
+        outline: none;
+    }
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #7d2ae8;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+    button:hover {
+        background: #9147ff;
+        transform: scale(1.02);
+    }
+
+.category-box {
+    margin-top: 30px;
+    text-align: left;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+.product-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1a1a1a;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.start-btn {
+    width: auto;
+    margin: 0;
+    padding: 8px 20px;
+    background: #27ae60;
+}
+
+.switch {
+    font-size: 0.8em;
+    margin-top: 15px;
+}
+
+    .switch a {
+        color: #a366ff;
+        text-decoration: none;
+    }
