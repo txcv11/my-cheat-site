@@ -1,11 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
 
 body {
     margin: 0;
-    padding: 0;
-    background: #0a0a0a;
+    background: #050505;
     color: white;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Poppins', sans-serif;
     overflow: hidden;
     display: flex;
     justify-content: center;
@@ -13,7 +12,6 @@ body {
     height: 100vh;
 }
 
-/* Yýldýz Animasyonu */
 #stars {
     position: fixed;
     top: 0;
@@ -21,18 +19,17 @@ body {
     width: 100%;
     height: 100%;
     z-index: -1;
-    background: radial-gradient(ellipse at bottom, #1B2735 0%, #090A0F 100%);
 }
 
 .star {
     position: absolute;
     background: white;
     border-radius: 50%;
-    opacity: 0.5;
-    animation: moveStars linear infinite;
+    opacity: 0.3;
+    animation: drift linear infinite;
 }
 
-@keyframes moveStars {
+@keyframes drift {
     from {
         transform: translateY(0);
     }
@@ -42,24 +39,19 @@ body {
     }
 }
 
-/* Kart Tasarýmý */
-.container {
-    z-index: 1;
-}
-
 .card {
-    background: rgba(20, 20, 20, 0.8);
+    background: rgba(10, 10, 10, 0.9);
     padding: 40px;
-    border-radius: 15px;
-    border: 1px solid #7d2ae8; /* Neon Mor */
-    box-shadow: 0 0 20px rgba(125, 42, 232, 0.2);
+    border-radius: 20px;
+    border: 1px solid #bc13fe;
+    box-shadow: 0 0 30px rgba(188, 19, 254, 0.15);
     text-align: center;
-    width: 350px;
-    backdrop-filter: blur(10px);
+    width: 360px;
+    backdrop-filter: blur(15px);
 }
 
 .wide {
-    width: 500px;
+    width: 550px;
 }
 
 .hidden {
@@ -67,74 +59,81 @@ body {
 }
 
 h2 {
-    color: #a366ff;
-    margin-bottom: 20px;
+    color: #bc13fe;
+    font-weight: 600;
+    margin-bottom: 25px;
 }
 
 input {
     width: 100%;
-    padding: 12px;
-    margin: 10px 0;
-    background: #151515;
-    border: 1px solid #333;
-    border-radius: 8px;
+    padding: 14px;
+    margin: 8px 0;
+    background: #111;
+    border: 1px solid #222;
+    border-radius: 10px;
     color: white;
     box-sizing: border-box;
+    transition: 0.3s;
 }
 
     input:focus {
-        border-color: #7d2ae8;
+        border-color: #bc13fe;
         outline: none;
+        box-shadow: 0 0 10px rgba(188, 19, 254, 0.3);
     }
 
 button {
     width: 100%;
-    padding: 12px;
-    margin-top: 20px;
-    background: #7d2ae8;
+    padding: 14px;
+    margin-top: 15px;
+    background: #bc13fe;
     border: none;
-    border-radius: 8px;
+    border-radius: 10px;
     color: white;
     font-weight: bold;
     cursor: pointer;
     transition: 0.3s;
+    text-transform: uppercase;
 }
 
     button:hover {
-        background: #9147ff;
-        transform: scale(1.02);
+        background: #d648ff;
+        transform: translateY(-2px);
     }
 
-.category-box {
-    margin-top: 30px;
+.category-title {
     text-align: left;
-    border-top: 1px solid #333;
-    padding-top: 20px;
+    font-size: 0.9em;
+    color: #888;
+    margin-bottom: 10px;
+    border-left: 3px solid #bc13fe;
+    padding-left: 10px;
 }
 
 .product-card {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: #1a1a1a;
+    background: #151515;
     padding: 15px;
-    border-radius: 10px;
-    margin-top: 10px;
+    border-radius: 12px;
+    margin-bottom: 10px;
 }
 
 .start-btn {
     width: auto;
     margin: 0;
     padding: 8px 20px;
-    background: #27ae60;
+    font-size: 0.8em;
 }
 
 .switch {
-    font-size: 0.8em;
-    margin-top: 15px;
+    font-size: 0.85em;
+    color: #666;
+    margin-top: 20px;
 }
 
     .switch a {
-        color: #a366ff;
+        color: #bc13fe;
         text-decoration: none;
     }

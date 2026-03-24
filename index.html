@@ -1,44 +1,48 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>K44N Software - Premium Access</title>
+    <title>K44N Software | Premium Hub</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div id="stars"></div>
-
     <div class="container">
-        <div id="register-section" class="card">
-            <h2>Kayıt Ol</h2>
-            <p>Erişim için geçerli bir lisans anahtarı girin.</p>
-            <input type="text" id="reg-user" placeholder="Kullanıcı Adı">
-            <input type="password" id="reg-pass" placeholder="Şifre">
-            <input type="text" id="reg-license" placeholder="Lisans Anahtarı (Örn: KAAN-2026)">
-            <button onclick="handleRegister()">Kayıt Ol</button>
-            <p class="switch">Zaten hesabın var mı? <a href="#" onclick="showLogin()">Giriş Yap</a></p>
-        </div>
-
-        <div id="login-section" class="card hidden">
-            <h2>Giriş Yap</h2>
-            <input type="text" id="login-user" placeholder="Kullanıcı Adı">
-            <input type="password" id="login-pass" placeholder="Şifre">
-            <button onclick="handleLogin()">Giriş Yap</button>
+        <div id="auth-section" class="card">
+            <h2 id="auth-title">Create Account</h2>
+            <div id="register-fields">
+                <input type="text" id="reg-user" placeholder="Username">
+                <input type="password" id="reg-pass" placeholder="Password">
+                <input type="text" id="reg-license" placeholder="License Key">
+                <button onclick="handleRegister()">Register</button>
+                <p class="switch">Have an account? <a href="#" onclick="toggleAuth(false)">Login</a></p>
+            </div>
+            <div id="login-fields" class="hidden">
+                <input type="text" id="login-user" placeholder="Username">
+                <input type="password" id="login-pass" placeholder="Password">
+                <button onclick="handleLogin()">Login</button>
+                <p class="switch">New here? <a href="#" onclick="toggleAuth(true)">Register</a></p>
+            </div>
         </div>
 
         <div id="dashboard" class="card hidden wide">
-            <h2>Hoş Geldin, <span id="user-display"></span></h2>
+            <h2>Welcome back, <span id="user-display" style="color: #bc13fe;">Kaan</span></h2>
             <div class="category-box">
-                <h3>Roblox Kategorisi</h3>
+                <div class="category-title">Growtopia Cheats</div>
                 <div class="product-card">
-                    <span>Roblox Multi-Tool v1.0</span>
-                    <button class="start-btn" onclick="startProgram()">START</button>
+                    <span>Sert Launcher v2.0 (Multi-Instance)</span>
+                    <button class="start-btn" onclick="launchCheat('growtopia')">START</button>
+                </div>
+
+                <div class="category-title" style="margin-top:20px;">Roblox Cheats</div>
+                <div class="product-card">
+                    <span>Universal Script Hub</span>
+                    <button class="start-btn" onclick="launchCheat('roblox')">START</button>
                 </div>
             </div>
         </div>
     </div>
-
     <script src="script.js"></script>
 </body>
 </html>
